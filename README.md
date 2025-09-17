@@ -1,16 +1,16 @@
-# submission_1
+# AniSuki
 
-A new Flutter project.
+A Dicoding Academy submission. Ik its name kinda eww-
 
-## Getting Started
+## Create a Simple App with Flutter
 
-This project is a starting point for a Flutter application.
+- Uses Stateless and Stateful Widget
+- Uses Navigator to switch between pages
+- Has more than 2 pages
 
-A few resources to get you started if this is your first Flutter project:
+But not yet:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Responsive
+- Attractive
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+:"(
